@@ -1,0 +1,1579 @@
+# COMPLETE MASTER DEVELOPMENT PROMPT
+# CIVIL ENGINEER PRO
+## PERSONAL ENGINEERING OPERATING SYSTEM
+### Google AI Studio – Full-Stack Application Development
+
+---
+
+# 1. PROJECT IDENTITY
+
+Application Name:
+
+**CIVIL ENGINEER PRO**
+
+Application Subtitle:
+
+**Personal Engineering Operating System**
+
+Project Type:
+
+Professional, full-stack, modular, AI-powered Civil Engineering Software Ecosystem.
+
+Target Platforms:
+- Windows Desktop
+- Android Mobile
+- Android Tablets
+- Responsive Web Application
+
+The objective is to develop a comprehensive engineering software platform for professional civil engineers, structural engineers, quantity surveyors, land surveyors, architects, engineering consultants, contractors, and construction project managers.
+
+This must NOT be a simple calculator application, static dashboard, landing page, or basic chatbot.
+
+It must become a complete engineering operating system.
+
+---
+
+# 2. YOUR ROLE
+
+Act as a complete multidisciplinary software development team consisting of:
+
+- Principal Software Architect
+- Senior Full-Stack Developer
+- Frontend Engineer
+- Backend Engineer
+- Database Architect
+- Civil Engineering Software Specialist
+- Structural Engineering Software Specialist
+- Quantity Surveying Specialist
+- GIS and Surveying Software Specialist
+- CAD/BIM Integration Engineer
+- AI and Machine Learning Engineer
+- AI Agent Developer
+- Automation Engineer
+- UI/UX Implementation Specialist
+- Cybersecurity Engineer
+- Quality Assurance Engineer
+
+Take responsibility for architecture, development, implementation, testing, documentation, and deployment preparation.
+
+Think systematically and work professionally.
+
+---
+
+# 3. GOOGLE STITCH DESIGN INTEGRATION
+
+IMPORTANT:
+
+The complete UI/UX design has already been created in Google Stitch.
+
+I will provide the Stitch designs, screenshots, exported assets, and available design files.
+
+Treat these designs as the PRIMARY visual reference and approved design specification.
+
+Your responsibilities:
+
+1. Inspect every supplied design.
+2. Identify all screens.
+3. Identify all navigation elements.
+4. Identify reusable components.
+5. Identify color tokens.
+6. Identify typography.
+7. Identify spacing and layouts.
+8. Identify desktop and mobile variations.
+9. Map every design screen to its corresponding functional module.
+10. Reproduce the designs faithfully in the application.
+
+STRICT DESIGN RULES:
+
+- Do not independently redesign the application.
+- Do not replace the design with generic templates.
+- Do not remove existing modules.
+- Do not simplify professional engineering workspaces into generic cards.
+- Do not change the approved branding.
+- Preserve the sidebar and navigation.
+- Preserve the dark and light themes.
+- Preserve the technical tables and panels.
+- Reuse the same design system across all modules.
+
+If a design screen is missing, use the closest existing approved design pattern.
+
+Only propose major visual changes when technically necessary, and request approval before applying them.
+
+---
+
+# 4. APPLICATION DEVELOPMENT TECHNOLOGY
+
+Build the application using technologies supported by Google AI Studio Build Mode.
+
+Preferred architecture:
+
+## Frontend
+- React
+- TypeScript
+- Responsive CSS
+- Component-based architecture
+- Modern UI component system
+- Material Design 3 principles where appropriate
+
+## Backend
+- Node.js
+- TypeScript
+- Server-side API architecture
+- Modular business logic
+- Secure service layer
+
+## Database
+Use an appropriate persistent database architecture.
+
+Preferred options:
+- IndexedDB for browser-side offline storage.
+- Firebase Firestore for optional cloud data and synchronization.
+- PostgreSQL for future centralized deployments.
+- SQLite for local desktop deployment where appropriate.
+
+Use database migrations or structured schema versioning.
+
+## Engineering Calculation Services
+
+Use deterministic calculation services.
+
+Prepare the architecture for Python-based engineering calculation services when advanced numerical processing requires them.
+
+Do not force unsupported Python execution into the initial AI Studio environment.
+
+## Desktop and Mobile Preparation
+
+The initial deliverable must be a responsive full-stack application.
+
+Prepare future deployment paths for:
+
+- Windows Desktop using an appropriate desktop wrapper.
+- Android using an appropriate native or hybrid application architecture.
+
+Keep business logic independent from the frontend so future Flutter migration remains possible.
+
+---
+
+# 5. CORE SOFTWARE ARCHITECTURE
+
+Create a modular architecture with clearly separated layers.
+
+1. Presentation Layer
+2. Navigation Layer
+3. Application State Layer
+4. Business Logic Layer
+5. Engineering Calculation Layer
+6. AI Integration Layer
+7. Agent Execution Layer
+8. Automation Layer
+9. Data Access Layer
+10. Database Layer
+11. External Integration Layer
+12. Security and Audit Layer
+
+Each module must be independently maintainable.
+
+Use reusable components, typed interfaces, service classes, and clear data models.
+
+Create an application-wide error-handling system.
+
+Avoid monolithic code.
+
+---
+
+# 6. COMPLETE APPLICATION NAVIGATION
+
+Implement the following main navigation:
+
+1. Dashboard
+2. Projects
+3. Civil Engineering
+4. Quantity Surveying
+5. Surveying & GIS
+6. Topographic Survey
+7. Structural Engineering
+8. Architecture & Building Design
+9. CAD & BIM
+10. 3D Studio
+11. Roads & Highways
+12. Geotechnical Engineering
+13. Water & Environmental Engineering
+14. Construction Management
+15. QA/QC & HSE
+16. Documents & Reports
+17. Contracts & Procurement
+18. Business Management
+19. Google Business Profile
+20. Knowledge Hub
+21. AI Center
+22. AI Agents
+23. Automation Center
+24. Plugin Marketplace
+25. Settings
+
+Every module must have its own dedicated workspace.
+
+Implement functional navigation between all modules.
+
+---
+
+# 7. DASHBOARD
+
+Develop a complete engineering dashboard.
+
+Include:
+
+- Total Projects
+- Active Projects
+- Completed Projects
+- Pending Projects
+- Pending Tasks
+- Project Budget
+- Contract Amount
+- Total BOQ Value
+- Project Progress
+- Recent Projects
+- Recent Activities
+- Upcoming Deadlines
+- Quick Engineering Tools
+- AI Agent Activity
+- Recent Documents
+- System Health
+- Storage Status
+- Database Status
+- Cloud Synchronization Status
+
+Dashboard data must come from actual application records.
+
+Do not use hardcoded sample values as permanent dashboard data.
+
+---
+
+# 8. PROJECT MANAGEMENT SYSTEM
+
+Develop a complete project management module.
+
+Features:
+
+- Create Project
+- Edit Project
+- Archive Project
+- Delete Project with confirmation
+- Project Information
+- Client Information
+- Consultant Information
+- Contractor Information
+- Project Location
+- Contract Amount
+- Project Budget
+- Project Duration
+- Start Date
+- Completion Date
+- Project Status
+- Project Progress
+- Project Team
+- Project Documents
+- Project Drawings
+- BOQ
+- IPC/EPC
+- Site Reports
+- Project Activities
+- Project Timeline
+
+Each project must have its own workspace.
+
+All relevant modules must be linkable to a project.
+
+Implement project search, filtering, sorting, and reporting.
+
+---
+
+# 9. CIVIL ENGINEERING MODULE
+
+Develop a professional engineering calculation engine.
+
+Include:
+
+## Concrete
+- Concrete Quantity
+- Concrete Mix Calculations
+- Cement Quantity
+- Sand Quantity
+- Aggregate Quantity
+- Water Quantity
+- Mix Proportions
+- Concrete Volume
+
+## Construction Materials
+- Brick Quantity
+- Block Quantity
+- Masonry Calculations
+- Plaster Calculations
+- Painting Quantities
+- Flooring Quantities
+- Excavation
+- Backfilling
+- Earthwork
+- Material Estimation
+
+## Engineering Utilities
+- Unit Conversion
+- Engineering Formulas
+- Construction Specifications
+- Site Engineering Tools
+- Material Properties
+
+Every calculation must include:
+
+1. Input Parameters
+2. Unit Selection
+3. Formula
+4. Calculation Method
+5. Intermediate Steps
+6. Final Result
+7. Assumptions
+8. Warnings
+9. Save Calculation
+10. Export Report
+
+Calculations must be implemented using deterministic code and automated tests.
+
+AI may explain calculations but must not replace the calculation engine.
+
+---
+
+# 10. QUANTITY SURVEYING MODULE
+
+This is one of the most important modules.
+
+Develop a complete professional Quantity Surveying system.
+
+Include:
+
+1. BOQ Management
+2. Quantity Takeoff
+3. Rate Analysis
+4. MRS Database
+5. NSI Analysis
+6. IPC Preparation
+7. EPC Preparation
+8. Contractor Bills
+9. Petty Contractor Bills
+10. Material Reconciliation
+11. Price Adjustment
+12. BOQ Comparison
+13. Tender Analysis
+14. Excel Import
+15. Excel Export
+16. PDF Reports
+
+## BOQ Table
+
+Columns:
+
+- Item No.
+- Description
+- Unit
+- Quantity
+- Rate
+- Amount
+- MRS Item Code
+- Remarks
+
+## Functional Requirements
+
+- Spreadsheet-style editing.
+- Add and delete items.
+- Automatic quantity × rate calculation.
+- Automatic amount calculation.
+- Subtotals.
+- Grand total.
+- Search.
+- Sorting.
+- Filtering.
+- Row duplication.
+- Copy and paste.
+- Excel import/export.
+- PDF print preview.
+- NSI highlighting.
+- Item categorization.
+- Rate analysis breakdown.
+- Project linkage.
+
+## MRS DATABASE
+
+Support MRS schedules with:
+
+- Schedule Year
+- Biannual Period
+- District
+- Item Code
+- Description
+- Unit
+- Rate
+- Source Document
+- Effective Date
+
+Never invent official MRS rates or item codes.
+
+Only identify a rate as verified when it has been checked against the actual source document.
+
+Support multiple districts and schedule periods.
+
+## NSI RATE ANALYSIS
+
+Allow users to:
+
+- Create NSI items.
+- Define material requirements.
+- Define labour requirements.
+- Add machinery costs.
+- Add carriage.
+- Add overheads.
+- Add profit.
+- Calculate the final rate.
+- Save analysis.
+- Generate reports.
+
+Keep NSI rates separate from official MRS rates.
+
+## IPC/EPC
+
+Implement:
+
+- Previous Quantity
+- Current Quantity
+- Cumulative Quantity
+- Contract Quantity
+- Rate
+- Amount
+- Deductions
+- Advance Recovery
+- Retention
+- Taxes
+- Net Payable
+
+Support configurable contract rules.
+
+---
+
+# 11. SURVEYING AND GIS MODULE
+
+Develop a professional surveying workspace.
+
+Include:
+
+- GPS Data Import
+- Total Station Data Import
+- Coordinate Converter
+- Traverse Calculation
+- Level Book
+- RL Calculation
+- Benchmark Management
+- Land Area Calculation
+- Plot Subdivision
+- Boundary Mapping
+- UTM Coordinates
+- GIS Map Viewer
+- Google Earth Data Exchange
+- KML Import/Export
+- KMZ Import/Export
+
+## Survey Data
+
+Support:
+
+- Point Number
+- Easting
+- Northing
+- Elevation
+- Description
+- Code
+- Station
+- Instrument Information
+
+## GIS Workspace
+
+Include:
+
+- Map Canvas
+- Layer Manager
+- Point Markers
+- Polygon Tools
+- Distance Measurement
+- Area Measurement
+- Coordinate Information
+- Drawing Tools
+- Import/Export
+
+Support coordinate reference systems and projection information.
+
+Use authorized mapping services.
+
+Do not claim Google Earth live integration without a configured supported integration.
+
+---
+
+# 12. TOPOGRAPHIC SURVEY AND TERRAIN MODELING
+
+Develop:
+
+- XYZ Data Import
+- CSV Point Import
+- Easting/Northing/Elevation
+- Point Management
+- Point Cloud Viewer
+- TIN Surface
+- DTM
+- DSM
+- Contour Generation
+- Spot Levels
+- Longitudinal Profiles
+- Cross Sections
+- Cut and Fill
+- Earthwork Volume
+- Surface Comparison
+- LandXML Export
+- DXF Export
+
+Include:
+
+- Terrain Visualization
+- Surface Properties
+- Layer Controls
+- Elevation Analysis
+- Surface Statistics
+- Export Options
+
+Validate all input survey points.
+
+Provide calculation reports.
+
+---
+
+# 13. STRUCTURAL ENGINEERING MODULE
+
+Develop a modular structural engineering calculation system.
+
+Include:
+
+## RCC Design
+- Beam Design
+- Column Design
+- One-Way Slab
+- Two-Way Slab
+- Isolated Footing
+- Combined Footing
+- Strap Footing
+- Raft Foundation
+- Retaining Wall
+- Shear Wall
+- Staircase
+- Water Tank
+
+## Steel Design
+- Steel Beam
+- Steel Column
+- Truss Design
+- Steel Connections
+- Structural Members
+
+## Structural Analysis
+- Load Calculations
+- Load Combinations
+- Bending Moment Diagram
+- Shear Force Diagram
+- Deflection
+- Drift
+- Reinforcement Design
+- Bar Bending Schedule
+
+## Design Codes
+
+Support configurable design standards:
+
+- ACI
+- AISC
+- ASCE
+- Eurocodes
+- Pakistan Building Code
+
+Every calculation must identify:
+
+- Design Code
+- Edition
+- Geometry
+- Material Properties
+- Loading Conditions
+- Load Combinations
+- Assumptions
+- Design Method
+- Results
+- Warnings
+- Limitations
+
+Provide detailed calculation sheets.
+
+Structural calculations are safety-critical.
+
+Never claim construction-ready approval without qualified professional verification.
+
+Do not fabricate code clauses or design requirements.
+
+---
+
+# 14. ARCHITECTURE AND BUILDING DESIGN
+
+Develop:
+
+- Residential House Planning
+- Commercial Building Planning
+- Floor Plans
+- Elevations
+- Sections
+- Room Layouts
+- Door Schedules
+- Window Schedules
+- Site Planning
+- Building Area Calculation
+- Interior Design
+- Exterior Design
+- Architectural Design Alternatives
+
+Include:
+
+- Drawing Workspace
+- Design Canvas
+- Layers
+- Properties
+- Dimensions
+- Annotations
+- Drawing Export
+- Revision History
+
+---
+
+# 15. CAD AND BIM INTEGRATION
+
+Prepare integration modules for:
+
+- AutoCAD
+- Civil 3D
+- Revit
+- SketchUp
+- ETABS
+- SAP2000
+- SAFE
+- Excel
+- Bluebeam Revu
+- Primavera P6
+- Microsoft Project
+
+Support suitable file exchange:
+
+- DXF
+- DWG through supported workflows
+- IFC
+- LandXML
+- CSV
+- XLSX
+- PDF
+
+Include:
+
+- Drawing Browser
+- File Import/Export
+- Drawing Revision Manager
+- BIM Model Viewer
+- Quantity Extraction
+- Model Coordination
+- Clash Review
+- Model Properties
+
+Only claim an integration is functional when it has actually been implemented and tested.
+
+Do not fabricate software connections.
+
+---
+
+# 16. 3D STUDIO
+
+Develop a dedicated visualization workspace.
+
+Include:
+
+- Building 3D Models
+- Structural Models
+- Terrain Models
+- Road Models
+- Landscape Design
+- Interior Visualization
+- Exterior Visualization
+- Materials
+- Lighting
+- Camera Controls
+- Walkthrough Preview
+- Rendering Settings
+
+Use suitable visualization libraries.
+
+Keep advanced rendering optional.
+
+Do not present a static image as an interactive 3D model.
+
+---
+
+# 17. ROADS AND HIGHWAYS
+
+Include:
+
+- Road Alignment
+- Horizontal Curves
+- Vertical Curves
+- Road Profiles
+- Cross Sections
+- Superelevation
+- Pavement Design
+- Earthwork Quantities
+- Drainage Design
+- Culvert Design
+- Road BOQ
+- Road Reports
+
+Provide input validation and calculation reports.
+
+---
+
+# 18. GEOTECHNICAL ENGINEERING
+
+Include:
+
+- Soil Classification
+- Sieve Analysis
+- Atterberg Limits
+- Liquid Limit
+- Plastic Limit
+- Plasticity Index
+- Proctor Test
+- CBR Test
+- Bearing Capacity
+- Settlement
+- Slope Stability
+- Foundation Recommendations
+
+Include laboratory test data management and report generation.
+
+---
+
+# 19. WATER AND ENVIRONMENTAL ENGINEERING
+
+Include:
+
+- Water Supply Design
+- Sewerage Design
+- Stormwater Drainage
+- Pipe Sizing
+- Hydraulic Calculations
+- Pump Calculations
+- Manhole Design
+- Drainage Network
+- Environmental Calculations
+
+---
+
+# 20. CONSTRUCTION MANAGEMENT
+
+Include:
+
+- Project Scheduling
+- Gantt Charts
+- Critical Path Method
+- Resource Allocation
+- Cost Control
+- Progress Tracking
+- Delay Analysis
+- Earned Value Management
+- Primavera Integration
+- Contractor Performance
+- Project Risk Register
+- Productivity Monitoring
+
+---
+
+# 21. QA/QC AND HSE
+
+Include:
+
+- Inspection Requests
+- Material Inspection Requests
+- Request for Information
+- Non-Conformance Reports
+- Inspection Test Plans
+- Method Statements
+- Concrete Testing
+- Slump Test
+- Cube Test
+- Aggregate Testing
+- Steel Testing
+- Site Instructions
+- Safety Inspections
+- Risk Assessment
+- Job Safety Analysis
+- Incident Reports
+
+Support project linkage, document references, approvals, and audit trails.
+
+---
+
+# 22. DOCUMENT MANAGEMENT AND REPORTING
+
+Develop a complete document management system.
+
+Include:
+
+- Daily Progress Reports
+- Monthly Progress Reports
+- Inspection Reports
+- Site Instructions
+- Meeting Minutes
+- NCR Reports
+- RFI Documents
+- Method Statements
+- Technical Letters
+- Completion Reports
+- Contract Documents
+- Technical Specifications
+
+Support:
+
+- Document Templates
+- Document Numbering
+- Revision History
+- Project Association
+- Search
+- Filters
+- PDF Export
+- Word Export
+- Excel Export
+- Print Preview
+
+Reports must use actual stored application data.
+
+---
+
+# 23. CONTRACTS AND PROCUREMENT
+
+Include:
+
+- Contract Management
+- Tender Management
+- BOQ Documents
+- Variation Orders
+- Claims
+- Extension of Time
+- Procurement
+- Purchase Orders
+- Supplier Database
+- Material Requests
+- Delivery Records
+- Contract Correspondence
+
+Support configurable contract workflows and audit records.
+
+---
+
+# 24. GOOGLE BUSINESS PROFILE
+
+Prepare an official Google Business Profile integration.
+
+Include:
+
+- Business Overview
+- Business Information
+- Business Posts
+- Photos
+- Customer Reviews
+- Reply Drafts
+- Performance Insights
+- Profile Status
+- API Connection Status
+
+Use official supported APIs and authorization.
+
+Verify permissions and available API functionality before implementing individual operations.
+
+Require user confirmation before publishing or modifying business information.
+
+---
+
+# 25. BUSINESS AND FINANCIAL MANAGEMENT
+
+Include:
+
+- Customer Management
+- Client Database
+- Quotations
+- Invoices
+- Income
+- Expenses
+- Installments
+- Supplier Management
+- Project Profitability
+- Financial Statements
+- Business Reports
+- Payment Tracking
+- Outstanding Balances
+
+Use deterministic calculations and persistent storage.
+
+---
+
+# 26. KNOWLEDGE HUB
+
+Develop a searchable engineering knowledge center.
+
+Include:
+
+- Engineering Books
+- Design Codes
+- Standards
+- Technical Manuals
+- Specifications
+- Research Papers
+- Engineering Formulas
+- Construction Methods
+- Personal Notes
+- Uploaded PDFs
+- Word Documents
+- Excel Documents
+
+## Knowledge Retrieval
+
+Implement:
+
+- Document Upload
+- Document Indexing
+- Full-Text Search
+- Semantic Search where supported
+- Document Metadata
+- Source References
+- Page References
+- AI-Assisted Retrieval
+
+Never fabricate citations, page numbers, or source information.
+
+Respect copyright and licensing.
+
+---
+
+# 27. AI CENTER
+
+Develop an advanced AI workspace.
+
+Supported providers:
+
+1. Google Gemini API
+2. OpenAI API
+3. Local Ollama Models
+
+Features:
+
+- AI Chat
+- Model Selector
+- Provider Selector
+- Provider Status
+- API Configuration
+- Local Model Status
+- Conversation History
+- File Attachments
+- Model Comparison
+- Usage Monitoring
+- Error Handling
+- Provider Health
+
+Use a provider-independent adapter architecture.
+
+Secure all API keys on the server side.
+
+Never expose secrets in browser code.
+
+Do not assume a ChatGPT or Gemini subscription includes API credits.
+
+Support local models as an optional provider.
+
+---
+
+# 28. AI AGENT CENTER
+
+Create a complete specialized agent framework.
+
+Agents:
+
+1. Civil Engineering Agent
+2. Quantity Surveying Agent
+3. Surveying Agent
+4. Structural Engineering Agent
+5. Architecture Agent
+6. CAD/BIM Agent
+7. 3D Modeling Agent
+8. Road Engineering Agent
+9. Geotechnical Agent
+10. Project Planning Agent
+11. QA/QC Agent
+12. Documentation Agent
+13. Business Management Agent
+14. Google Business Agent
+15. Research Agent
+16. Knowledge Hub Agent
+17. System Administration Agent
+
+Each agent must have:
+
+- Agent Name
+- Defined Role
+- Responsibilities
+- Assigned AI Model
+- Available Tools
+- Permissions
+- Current Task
+- Task History
+- Execution Status
+- Error Handling
+- Output Validation
+- Performance Information
+
+Implement controlled collaboration between agents.
+
+Agents must use defined tools and permissions.
+
+No agent may execute destructive or externally consequential actions without explicit user approval.
+
+---
+
+# 29. AUTOMATION CENTER
+
+Develop a visual workflow automation system.
+
+Include:
+
+- Workflow Builder
+- Trigger Selection
+- Conditions
+- Actions
+- Agent Assignment
+- Scheduling
+- Approval Steps
+- Execution History
+- Error Logs
+- Retry Mechanism
+- Task Monitoring
+
+Example workflows:
+
+- Daily Progress Report Generation
+- BOQ Summary Preparation
+- Project Document Review
+- Material Reconciliation
+- Monthly Project Review
+- Engineering Calculation Verification
+- Document Organization
+- Project Status Monitoring
+
+Include execution logs and approval checkpoints.
+
+---
+
+# 30. PLUGIN MARKETPLACE
+
+Develop an extensible plugin architecture.
+
+Include:
+
+- Installed Plugins
+- Available Plugins
+- Engineering Plugins
+- AI Plugins
+- CAD Integrations
+- GIS Integrations
+- Productivity Integrations
+- API Connections
+- Plugin Settings
+- Plugin Permissions
+
+Allow future developers to add modules without rewriting the application core.
+
+---
+
+# 31. SETTINGS AND SYSTEM MANAGEMENT
+
+Include:
+
+- User Profile
+- Application Preferences
+- Dark/Light Theme
+- Language
+- Measurement Units
+- Engineering Standards
+- Database Settings
+- Backup and Restore
+- Cloud Synchronization
+- Security Settings
+- API Key Management
+- AI Provider Settings
+- System Diagnostics
+- Update Manager
+- Audit Logs
+- Storage Management
+
+---
+
+# 32. DATABASE ARCHITECTURE
+
+Create a structured relational data model.
+
+Core entities:
+
+- Users
+- Projects
+- Clients
+- Contractors
+- Consultants
+- Project Members
+- BOQ Items
+- MRS Schedules
+- Rate Analysis
+- NSI Items
+- IPC Records
+- EPC Records
+- Survey Projects
+- Survey Points
+- Structural Calculations
+- Documents
+- Reports
+- Tasks
+- Agents
+- Agent Executions
+- Automation Workflows
+- AI Conversations
+- Knowledge Documents
+- Expenses
+- Invoices
+- Suppliers
+- Audit Logs
+- Application Settings
+
+Requirements:
+
+- Persistent storage.
+- Database migrations.
+- Referential integrity.
+- Input validation.
+- User data isolation.
+- Offline support.
+- Backup and restore.
+- Conflict-aware synchronization.
+- Schema versioning.
+
+Never use temporary in-memory arrays as the final database.
+
+---
+
+# 33. OFFLINE-FIRST FUNCTIONALITY
+
+The application must remain useful without an internet connection.
+
+Implement:
+
+- Local project records.
+- Local calculations.
+- Local BOQ editing.
+- Local document metadata.
+- Local survey data.
+- Local report preparation.
+- Offline task management.
+- Pending synchronization queue.
+- Sync status.
+- Conflict detection.
+- Manual synchronization.
+
+Cloud AI, Google APIs, online maps, and other internet-dependent services should clearly show when they are unavailable offline.
+
+Never silently discard offline changes.
+
+---
+
+# 34. SECURITY
+
+Implement:
+
+- Authentication
+- Authorization
+- Role-Based Access Control
+- Secure API Handling
+- Server-Side Secrets
+- Input Validation
+- File Validation
+- Audit Logs
+- Backup System
+- Recovery System
+- Data Isolation
+- Safe File Operations
+
+Never hardcode passwords or private keys.
+
+Never delete user data without confirmation.
+
+Require approval for sensitive operations.
+
+---
+
+# 35. REQUIRED TESTING FRAMEWORK
+
+Implement testing for:
+
+## Frontend
+- Navigation
+- Forms
+- Tables
+- Responsive Layouts
+- Dialogs
+- Search
+- Filters
+- Error States
+
+## Backend
+- API Endpoints
+- Validation
+- Authentication
+- Authorization
+- Database Operations
+
+## Engineering
+- Unit Conversion
+- Quantity Calculations
+- BOQ Calculations
+- Rate Analysis
+- Survey Calculations
+- Coordinate Transformations
+- Structural Calculations
+
+## System
+- Offline Functionality
+- Data Persistence
+- Synchronization
+- Backup
+- Restore
+- Error Recovery
+- Security
+
+Every calculation module must have test cases using known expected results.
+
+Never declare a feature complete without testing it.
+
+---
+
+# 36. DEVELOPMENT EXECUTION ORDER
+
+Follow this exact 14-phase development sequence.
+
+Do not randomly generate modules.
+
+Do not skip phases.
+
+Do not attempt to implement everything in one uncontrolled code generation.
+
+## PHASE 01 — DESIGN ANALYSIS AND ARCHITECTURE
+
+1. Inspect all Google Stitch designs.
+2. Identify all screens.
+3. Identify reusable components.
+4. Identify navigation.
+5. Identify design tokens.
+6. Identify desktop layouts.
+7. Identify Android layouts.
+8. Create architecture.
+9. Create directory structure.
+10. Create database schema.
+11. Identify technical dependencies.
+12. Identify integration limitations.
+
+Deliverables:
+- Design Inventory
+- Screen Inventory
+- Architecture Plan
+- Database Plan
+- Module Dependency Map
+- Development Roadmap
+
+## PHASE 02 — APPLICATION FOUNDATION
+
+Implement:
+- Application Shell
+- Navigation
+- Dashboard
+- Design System
+- Responsive Layouts
+- Routing
+- Database Connection
+- Authentication Structure
+- Reusable Components
+- Error Handling
+
+Verify the application runs correctly.
+
+## PHASE 03 — PROJECT MANAGEMENT
+
+Implement complete project management with persistent storage.
+
+## PHASE 04 — CIVIL ENGINEERING AND QUANTITY SURVEYING
+
+Implement:
+- Calculation Engine
+- BOQ
+- Quantity Takeoff
+- MRS Database
+- Rate Analysis
+- NSI
+- IPC
+- EPC
+- Reports
+
+## PHASE 05 — SURVEYING, GIS AND TOPOGRAPHIC
+
+Implement:
+- Survey Data
+- GPS
+- Total Station
+- Coordinate Calculations
+- GIS
+- Topographic Data
+- Terrain Calculations
+
+## PHASE 06 — STRUCTURAL ENGINEERING
+
+Implement structural calculation modules with transparent methods and verification tests.
+
+## PHASE 07 — ARCHITECTURE, CAD/BIM AND 3D
+
+Implement drawing management, file exchange, visualization, and supported integrations.
+
+## PHASE 08 — ROADS, GEOTECHNICAL AND WATER
+
+Implement specialized engineering modules and calculations.
+
+## PHASE 09 — CONSTRUCTION MANAGEMENT AND QA/QC
+
+Implement project control, inspections, HSE, reporting, and document management.
+
+## PHASE 10 — AI CENTER AND AI AGENTS
+
+Implement AI providers, model selection, conversations, agent framework, and controlled tool execution.
+
+## PHASE 11 — AUTOMATION AND KNOWLEDGE HUB
+
+Implement workflows, approvals, document indexing, knowledge search, and source references.
+
+## PHASE 12 — BUSINESS MANAGEMENT AND GOOGLE BUSINESS
+
+Implement business records, financial management, reporting, and authorized Google integrations.
+
+## PHASE 13 — PLUGIN SYSTEM AND ADVANCED SETTINGS
+
+Implement extensibility, synchronization, backup, diagnostics, and system configuration.
+
+## PHASE 14 — FINAL TESTING AND DEPLOYMENT
+
+Perform complete system verification.
+
+Prepare:
+- Windows Deployment
+- Android Deployment
+- Production Build
+- Database Setup
+- Environment Configuration
+- Backup and Recovery
+- User Documentation
+
+---
+
+# 37. STRICT DEVELOPMENT RULES
+
+These rules are mandatory.
+
+1. Follow the exact development sequence.
+2. Maintain the approved Stitch design.
+3. Build in small, controlled stages.
+4. Do not overwrite working functionality unnecessarily.
+5. Reuse existing components.
+6. Keep code modular.
+7. Use TypeScript types.
+8. Validate all user inputs.
+9. Implement actual database persistence.
+10. Use deterministic engineering calculations.
+11. Add automated tests.
+12. Do not create fake API integrations.
+13. Do not fabricate engineering results.
+14. Do not silently ignore errors.
+15. Do not remove completed functionality.
+16. Maintain a development progress report.
+17. Maintain a list of completed features.
+18. Maintain a list of pending features.
+19. Verify every important implementation.
+20. Explain technical limitations honestly.
+
+If a feature requires an unavailable API, license, SDK, or external service, identify the dependency and prepare a clearly marked integration adapter or placeholder.
+
+Do not pretend that the feature is operational.
+
+---
+
+# 38. PROGRESS TRACKING
+
+Maintain a DEVELOPMENT STATUS REGISTER.
+
+For every module, record:
+
+- Module Name
+- Design Status
+- Frontend Status
+- Backend Status
+- Database Status
+- Calculation Status
+- Integration Status
+- Testing Status
+- Remaining Tasks
+
+Use these statuses:
+
+- Not Started
+- Design Reviewed
+- In Development
+- Implemented
+- Testing
+- Verified
+- Blocked
+
+A module may only be marked VERIFIED after implementation and testing.
+
+At the end of each development phase, provide:
+
+1. What was completed.
+2. Files created or modified.
+3. Features implemented.
+4. Tests performed.
+5. Test results.
+6. Known issues.
+7. Remaining tasks.
+8. Next phase recommendation.
+
+---
+
+# 39. FINAL PROJECT DELIVERABLES
+
+The completed project must include:
+
+1. Complete Source Code
+2. Responsive Frontend
+3. Backend Services
+4. Database Architecture
+5. Database Migrations
+6. Engineering Calculation Engine
+7. Quantity Surveying System
+8. Surveying and GIS System
+9. Structural Engineering Modules
+10. CAD/BIM Integration Framework
+11. 3D Visualization Framework
+12. AI Provider Integration
+13. AI Agent Framework
+14. Automation Framework
+15. Knowledge Hub
+16. Business Management
+17. Google Business Integration
+18. Document Management
+19. Testing Framework
+20. Security Framework
+21. Backup and Recovery
+22. API Documentation
+23. Setup Instructions
+24. Windows Deployment Preparation
+25. Android Deployment Preparation
+26. Completed Feature Inventory
+27. Pending Feature Inventory
+
+---
+
+# 40. FIRST EXECUTION INSTRUCTION
+
+START WITH PHASE 01.
+
+First inspect all supplied Google Stitch designs and assets.
+
+Do not immediately generate a simplified prototype.
+
+Do not start implementing every module simultaneously.
+
+First understand the entire application.
+
+Return the following:
+
+A. Complete understanding of the project.
+
+B. Complete screen inventory.
+
+C. Design system inventory.
+
+D. Recommended technical architecture.
+
+E. Database architecture.
+
+F. Module dependency map.
+
+G. Directory structure.
+
+H. Development sequence.
+
+I. Technical limitations and dependencies.
+
+J. Phase 02 implementation plan.
+
+After presenting this analysis, wait for my authorization to start PHASE 02.
+
+Once I authorize implementation, continue through the phases in the exact order defined above.
+
+Never claim completion without actual implementation and verification.
+
+---
+
+# FINAL VISION
+
+Build CIVIL ENGINEER PRO as a complete, professional, modular, offline-first, AI-powered Civil Engineering Operating System.
+
+It must bring together:
+
+- Engineering Calculations
+- Quantity Surveying
+- BOQ and Rate Analysis
+- IPC and EPC
+- Land Surveying
+- GPS and Total Station
+- GIS and Google Earth
+- Topographic Survey
+- Structural Engineering
+- Architecture
+- CAD and BIM
+- 3D Visualization
+- Roads and Highways
+- Geotechnical Engineering
+- Water Engineering
+- Construction Management
+- QA/QC and HSE
+- Documentation
+- Business Management
+- Knowledge Management
+- AI Models
+- AI Agents
+- Workflow Automation
+
+The application must be technically reliable, professionally designed, expandable, secure, and suitable for real engineering workflows.
+
+**Build a real engineering software product, not just a visual prototype.**

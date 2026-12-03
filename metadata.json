@@ -1,0 +1,6 @@
+{
+  "name": "CIVIL ENGINEER PRO",
+  "description": "Personal Engineering Operating System — full-stack, offline-first modular platform for civil, structural, quantity surveying, GIS/surveying, and construction engineering.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

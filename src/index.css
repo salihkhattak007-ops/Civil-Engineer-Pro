@@ -1,0 +1,241 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Civil Engineer Pro — Executive Architectural Design System
+ * Dark: Obsidian & Titanium Slate | Light: Swiss Drafting Vellum & Ink | Specialty: Blueprint Mode
+ */
+:root {
+  color-scheme: light;
+  --cep-canvas: #f5f6f8;
+  --cep-surface: #ffffff;
+  --cep-surface-alt: #f9fafb;
+  --cep-surface-elevated: #eff2f6;
+  --cep-header-row: #f3f5f8;
+  --cep-border: #dfe4ec;
+  --cep-border-subtle: rgba(17, 24, 39, 0.075);
+  --cep-grid-line: rgba(17, 24, 39, 0.03);
+
+  --cep-text: #111827;
+  --cep-text-secondary: #374151;
+  --cep-text-muted: #586272;
+  --cep-text-unit: #6e7889;
+
+  --cep-vector: #1e5bb8;
+  --cep-vector-bg: rgba(30, 91, 184, 0.08);
+  --cep-vector-border: rgba(30, 91, 184, 0.24);
+  --cep-exec: #1e40af;
+  --cep-exec-hover: #1d4ed8;
+  --cep-telemetry: #1e5bb8;
+
+  --cep-ok: #157f58;
+  --cep-ok-bg: rgba(21, 127, 88, 0.08);
+  --cep-ok-border: rgba(21, 127, 88, 0.24);
+  --cep-warn: #a66611;
+  --cep-warn-bg: rgba(166, 102, 17, 0.09);
+  --cep-warn-border: rgba(166, 102, 17, 0.26);
+  --cep-err: #b91c1c;
+  --cep-err-bg: rgba(185, 28, 28, 0.08);
+  --cep-err-border: rgba(185, 28, 28, 0.24);
+
+  --cep-shadow-card: 0 1px 2px rgba(17, 24, 39, 0.04);
+  --cep-shadow-flyout: 0 16px 40px -8px rgba(17, 24, 39, 0.18), 0 4px 12px -2px rgba(17, 24, 39, 0.07);
+}
+
+.dark {
+  color-scheme: dark;
+  --cep-canvas: #0d1015;
+  --cep-surface: #141820;
+  --cep-surface-alt: #10141b;
+  --cep-surface-elevated: #1c222d;
+  --cep-header-row: #171c26;
+  --cep-border: #252c38;
+  --cep-border-subtle: rgba(226, 232, 240, 0.08);
+  --cep-grid-line: rgba(226, 232, 240, 0.028);
+
+  --cep-text: #f0f3f8;
+  --cep-text-secondary: #b9c2d0;
+  --cep-text-muted: #848f9f;
+  --cep-text-unit: #687385;
+
+  --cep-vector: #60a5fa;
+  --cep-vector-bg: rgba(96, 165, 250, 0.1);
+  --cep-vector-border: rgba(96, 165, 250, 0.28);
+  --cep-exec: #2b5ce6;
+  --cep-exec-hover: #3b6cf0;
+  --cep-telemetry: #60a5fa;
+
+  --cep-ok: #3eba88;
+  --cep-ok-bg: rgba(62, 186, 136, 0.1);
+  --cep-ok-border: rgba(62, 186, 136, 0.26);
+  --cep-warn: #dfa23a;
+  --cep-warn-bg: rgba(223, 162, 58, 0.1);
+  --cep-warn-border: rgba(223, 162, 58, 0.28);
+  --cep-err: #e26a6a;
+  --cep-err-bg: rgba(226, 106, 106, 0.11);
+  --cep-err-border: rgba(226, 106, 106, 0.28);
+
+  --cep-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --cep-shadow-flyout: 0 22px 50px -12px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(226, 232, 240, 0.08);
+}
+
+.blueprint-mode,
+.dark.blueprint-mode,
+html.blueprint-mode {
+  color-scheme: dark;
+  --cep-canvas: #020e1f;
+  --cep-surface: #061933;
+  --cep-surface-alt: #04142b;
+  --cep-surface-elevated: #0c274d;
+  --cep-header-row: #082142;
+  --cep-border: #14477d;
+  --cep-border-subtle: rgba(20, 71, 125, 0.55);
+  --cep-grid-line: rgba(56, 189, 248, 0.08);
+
+  --cep-text: #ffffff;
+  --cep-text-secondary: #cde7ff;
+  --cep-text-muted: #7ec0ee;
+  --cep-text-unit: #38bdf8;
+
+  --cep-vector: #00e5ff;
+  --cep-vector-bg: rgba(0, 229, 255, 0.16);
+  --cep-vector-border: rgba(0, 229, 255, 0.4);
+  --cep-exec: #0284c7;
+  --cep-exec-hover: #0ea5e9;
+  --cep-telemetry: #38bdf8;
+
+  --cep-ok: #00ff88;
+  --cep-ok-bg: rgba(0, 255, 136, 0.14);
+  --cep-ok-border: rgba(0, 255, 136, 0.35);
+  --cep-warn: #ffe600;
+  --cep-warn-bg: rgba(255, 230, 0, 0.14);
+  --cep-warn-border: rgba(255, 230, 0, 0.35);
+  --cep-err: #ff2a51;
+  --cep-err-bg: rgba(255, 42, 81, 0.18);
+  --cep-err-border: rgba(255, 42, 81, 0.4);
+
+  --cep-shadow-card: 0 1px 3px rgba(0, 10, 30, 0.4);
+  --cep-shadow-flyout: 0 16px 40px rgba(0, 10, 30, 0.85);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--cep-canvas);
+    color: var(--cep-text);
+    font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 13px;
+    line-height: 19px;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition:
+      background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .dark body {
+    letter-spacing: 0.008em;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--cep-vector);
+    outline-offset: -1px;
+  }
+
+  input[type='date']::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.85;
+  }
+
+  input[type='date']::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+  }
+}
+
+/* Smooth cross-fade applied transiently when switching between default UI and .blueprint-mode */
+html.cep-theme-transition,
+html.cep-theme-transition *,
+html.cep-theme-transition *::before,
+html.cep-theme-transition *::after {
+  transition-property: background-color, border-color, color, fill, stroke, box-shadow !important;
+  transition-duration: 240ms !important;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.font-display {
+  font-family: 'Manrope', 'DM Sans', system-ui, sans-serif;
+  letter-spacing: -0.018em;
+}
+
+.font-mono-tech {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.label-caps {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 14px;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+/* Subtle architectural drafting grid canvas background */
+.cep-drafting-grid {
+  background-color: var(--cep-canvas);
+  background-image:
+    linear-gradient(to right, var(--cep-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--cep-grid-line) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Refined workstation scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cep-border);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cep-text-unit);
+}

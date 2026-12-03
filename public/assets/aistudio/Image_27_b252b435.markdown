@@ -1,0 +1,233 @@
+---
+name: Technical Operating System
+colors:
+  surface: '#0a1327'
+  surface-dim: '#0a1327'
+  surface-bright: '#30394e'
+  surface-container-lowest: '#050e21'
+  surface-container-low: '#121b2f'
+  surface-container: '#161f33'
+  surface-container-high: '#212a3e'
+  surface-container-highest: '#2c344a'
+  on-surface: '#d9e2fe'
+  on-surface-variant: '#bcc9ce'
+  inverse-surface: '#d9e2fe'
+  inverse-on-surface: '#273045'
+  outline: '#869398'
+  outline-variant: '#3d494d'
+  surface-tint: '#4cd6fb'
+  primary: '#4cd6fb'
+  on-primary: '#003642'
+  primary-container: '#00b4d8'
+  on-primary-container: '#00414f'
+  inverse-primary: '#00677d'
+  secondary: '#b4c5ff'
+  on-secondary: '#002a78'
+  secondary-container: '#0053db'
+  on-secondary-container: '#cdd7ff'
+  tertiary: '#7bd0ff'
+  on-tertiary: '#00354a'
+  tertiary-container: '#21b1eb'
+  on-tertiary-container: '#004059'
+  error: '#ffb4ab'
+  on-error: '#690005'
+  error-container: '#93000a'
+  on-error-container: '#ffdad6'
+  primary-fixed: '#b3ebff'
+  primary-fixed-dim: '#4cd6fb'
+  on-primary-fixed: '#001f27'
+  on-primary-fixed-variant: '#004e5f'
+  secondary-fixed: '#dbe1ff'
+  secondary-fixed-dim: '#b4c5ff'
+  on-secondary-fixed: '#00174b'
+  on-secondary-fixed-variant: '#003ea8'
+  tertiary-fixed: '#c4e7ff'
+  tertiary-fixed-dim: '#7bd0ff'
+  on-tertiary-fixed: '#001e2c'
+  on-tertiary-fixed-variant: '#004c69'
+  background: '#0a1327'
+  on-background: '#d9e2fe'
+  surface-variant: '#2c344a'
+typography:
+  headline-xl:
+    fontFamily: Inter
+    fontSize: 32px
+    fontWeight: '600'
+    lineHeight: 40px
+    letterSpacing: -0.02em
+  headline-xl-mobile:
+    fontFamily: Inter
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 32px
+    letterSpacing: -0.01em
+  headline-lg:
+    fontFamily: Inter
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 32px
+    letterSpacing: -0.01em
+  headline-lg-mobile:
+    fontFamily: Inter
+    fontSize: 20px
+    fontWeight: '600'
+    lineHeight: 28px
+    letterSpacing: 0em
+  headline-sm:
+    fontFamily: Inter
+    fontSize: 18px
+    fontWeight: '500'
+    lineHeight: 24px
+    letterSpacing: 0em
+  body-lg:
+    fontFamily: Inter
+    fontSize: 15px
+    fontWeight: '400'
+    lineHeight: 22px
+    letterSpacing: 0em
+  body-md:
+    fontFamily: Inter
+    fontSize: 13px
+    fontWeight: '400'
+    lineHeight: 18px
+    letterSpacing: 0em
+  body-sm:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 16px
+    letterSpacing: 0.01em
+  data-mono-lg:
+    fontFamily: JetBrains Mono
+    fontSize: 14px
+    fontWeight: '500'
+    lineHeight: 20px
+    letterSpacing: -0.01em
+  data-mono-md:
+    fontFamily: JetBrains Mono
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 16px
+    letterSpacing: 0em
+  data-mono-sm:
+    fontFamily: JetBrains Mono
+    fontSize: 11px
+    fontWeight: '400'
+    lineHeight: 14px
+    letterSpacing: 0.02em
+  label-caps:
+    fontFamily: JetBrains Mono
+    fontSize: 10px
+    fontWeight: '600'
+    lineHeight: 14px
+    letterSpacing: 0.08em
+rounded:
+  sm: 0.125rem
+  DEFAULT: 0.25rem
+  md: 0.375rem
+  lg: 0.5rem
+  xl: 0.75rem
+  full: 9999px
+spacing:
+  gutter: 0.5rem
+  gutter-desktop: 0.75rem
+  margin: 0.75rem
+  margin-desktop: 1rem
+  space-xs: 0.25rem
+  space-sm: 0.375rem
+  space-md: 0.75rem
+  space-lg: 1rem
+  space-xl: 1.5rem
+---
+
+## Brand & Style
+This design system is tailored for civil infrastructure directors, structural leads, and field project engineers navigating complex multi-layered spatial and numerical data. The interface projects high reliability, industrial precision, and absolute computational authority—drawing directly from workstation-grade drafting suites like Civil 3D, MicroStation, and Trimble Business Center.
+
+The aesthetic fuses **Modern Technical Minimalism** with **Industrial Software Utilitarianism**:
+- High-density visual structure built to sustain extended 10+ hour sessions without optical fatigue.
+- Strict structural framing replacing decorative shadows with micro-line coordinate boundaries.
+- Precision telemetry markers, drafting reticles, and deliberate data prioritization.
+- Total elimination of decorative whimsy; every pixel, line, and contrast tier communicates system status, physical coordinates, calculation states, or structural tolerance warnings.
+
+## Colors
+The palette evokes an illuminated digital drafting room, balancing deep atmospheric dark slate navies with cold architectural blues and high-visibility status indicators.
+
+- **Background Layers:**
+  - Base Viewport Canvas: `#0B111E` (Darkest void; host for 3D viewports, vector sheets, and calculations).
+  - Surface Dock & Panels: `#111A2E` (Docked panels, property grids, layer trees).
+  - Raised Flyouts & Inspectors: `#1A243B` (Tool palettes, nested menus, modal dialogues).
+- **Structural Dividing Lines:** `#233251` (Strict 1px structural boundaries defining the layout grid).
+- **Key Engineering Accents:**
+  - Primary Vector / Active State: `#00B4D8` (Technical Cyan for selection vertices, crosshairs, active tool states).
+  - Structural Execution / Primary Actions: `#2563EB` (Royal Engineering Blue for processing actions, recalculation triggers, commit flows).
+  - Telemetry & Informational Highlight: `#38BDF8` (Sky blue for secondary coordinates, snaps, dimension readouts).
+- **Functional Semantics:**
+  - Structural Failure / Tolerance Breach: `#EF4444` (Critical structural alerts, shear failures).
+  - Deformation Warning / Advisory: `#F59E0B` (Load recalculation warning, alignment drift).
+  - Equilibrium / Verified: `#10B981` (Tolerance checks passed, model synchronized).
+
+## Typography
+Typography is split into two strict disciplines: **Operational Interface Sans** (`Inter`) and **Engineered Telemetry Monospace** (`JetBrains Mono`).
+
+- `Inter` provides neutral, high-legibility typographic clarity for hierarchy, panel headers, property categories, and system navigation.
+- `JetBrains Mono` governs numerical measurements, CAD properties, coordinate systems (Northing/Easting/Elevation), stationing marks, structural load factors, and data grid cells.
+- Numbers must always render in tabular lining figures (`font-variant-numeric: tabular-nums`) to maintain vertical column registration across live coordinate tracking, volumetric takeoffs, and structural calculation summaries.
+- Section headers and property group labels use `label-caps` in uppercase format with wide letter spacing to echo blueprint documentation standards.
+
+## Layout & Spacing
+The layout model employs a high-density, multi-pane workbench paradigm engineered to maximize viewport real estate while surfacing contextual tooling.
+
+- **Workspace Architecture:**
+  - **Desktop (1024px+):** Fixed-dock paneling surrounding a fluid central canvas. Left dock: Model hierarchy/BIM tree (260px). Right dock: Multi-tab property grid & inspector (320px). Bottom panel: Collapsible survey tabular grid / timeline / console (variable height, default 240px). Top toolbar: 40px rigid command ribbon.
+  - **Tablet (768px - 1023px):** Side panels collapse into flyout drawers overlaid on the primary viewport. Bottom panel switches to a swipeable bottom sheet.
+  - **Mobile (< 768px):** Single-column workflow orientation. Direct model interaction toggles between "Inspect Mode" (full viewport with bottom floating HUD) and "Data Sheet Mode" (scrollable tabbed sheets for survey/takeoff logs).
+- **Rhythm & Grid:** Built on an exacting 4px sub-grid, standardizing 6px (`space-sm`) and 12px (`space-md`) paddings for components to achieve compact, information-dense utility layouts.
+
+## Elevation & Depth
+This system eliminates soft drop shadows and consumer-style ambient diffusion, replacing them with **Tonal Layering** and **Crisp Structural Outlines**:
+
+- **Ground Base Canvas (`#0B111E`):** The lowest layer, housing primary interactive model canvases, orthophoto projections, and coordinate mesh grids.
+- **Docked Panels (`#111A2E`):** Contiguous with base boundaries, separated exclusively by 1px solid structural rules (`#233251`).
+- **Floating Modals & Flyouts (`#1A243B`):** Framed with a 1px border (`#233251`). When overlapping the interactive CAD canvas, panels apply a crisp mechanical shadow: `0 4px 16px rgba(0, 0, 0, 0.65)` with zero soft blur bleed.
+- **Active Focus & Selection:** High-contrast 1px accent highlights (`#00B4D8`) trace the entire perimeter of active viewport panels, focused input cells, or selected geometry elements.
+
+## Shapes
+Geometry is disciplined, utilitarian, and structural:
+
+- Standard controls, text fields, contextual panels, table headers, and command buttons utilize `roundedness: 1` (0.25rem / 4px border radius). This provides just enough softening to prevent visual harshness without degrading workstation-grade density.
+- Precision pill silhouettes (`rounded-full`) are reserved exclusively for **CAD Status Indicators**, **Layer Badges**, and **Coordinate Snapping Tags**.
+- Nested tabs, property groups, and viewport splitters maintain strict right angles (`0px`) at outer conjunctions, preserving clean rectilinear alignment across docked panel borders.
+
+## Components
+
+### Buttons & Tool Ribbon Controls
+- **Command Buttons (Primary):** Solid `#2563EB` fill, white `#FFFFFF` text, 4px radius. In active or processing state, shifts to `#00B4D8` with dark `#0B111E` typography.
+- **Tool Ribbon Toggles (CAD Tools):** 32x32px or 28x28px square-proportioned icon buttons. Background `#111A2E`, border 1px `#233251`. When active/selected: background `#1A243B`, border 1px `#00B4D8`, icon color `#00B4D8`.
+- **Destructive/Abort Actions:** Background `#111A2E`, border 1px `#EF4444`, text `#EF4444`.
+
+### CAD Status Pills & Badges
+- Compact indicators rendering status, snapping modes, and coordinate projections.
+- Shape: Fully rounded pill, height 20px, typography `data-mono-sm`.
+- Types:
+  - *Active Snap (Endpoint, Center, Intersection):* Border `#00B4D8`, background `rgba(0, 180, 216, 0.12)`, text `#00B4D8`.
+  - *Calculation Status (Synchronized):* Border `#10B981`, background `rgba(16, 185, 129, 0.12)`, text `#10B981`.
+  - *Overload / Out of Tolerance:* Border `#EF4444`, background `rgba(239, 68, 68, 0.15)`, text `#FCA5A5`.
+
+### High-Density Data Tables (Survey Logs, Bill of Materials, Station Points)
+- **Header:** Height 28px, background `#162035`, text `label-caps` in muted slate (`#94A3B8`), bottom border 1px `#233251`.
+- **Rows:** Height 26px, typography `data-mono-md`, alternating row striping (`#111A2E` and `#0E1626`).
+- **Cells:** Right-aligned numerical measurements, left-aligned entity names. Border right 1px `rgba(35, 50, 81, 0.4)`.
+- **Selected Row:** Background `rgba(0, 180, 216, 0.15)`, left accent border 2px solid `#00B4D8`.
+
+### Input Fields & Property Grid
+- Two-column horizontal key/value layout. Property label (left, 40% width, `body-sm`, `#94A3B8`), value input (right, 60% width).
+- Value cell background `#0B111E`, border 1px `#233251`, text `data-mono-md` (`#F8FAFC`).
+- Focus state: Border 1px `#00B4D8` with no glow or outer spread ring. Numeric inputs support inline unit labels (e.g., `m`, `kN/m²`, `ft`, `deg`) rendered in muted `#64748B`.
+
+### Checkboxes & Toggle Switches
+- Checkboxes: 14x14px square, 2px radius, border 1px `#233251`, background `#0B111E`. Checked state: background `#2563EB`, white vector checkmark.
+- Layer Visibility Toggles: Stylized eye / lock icons directly embedded in the tree nodes, highlighting `#00B4D8` when visible/unlocked.
+
+### Specialized System Components
+- **Coordinate Reticle / Telemetry HUD:** Fixed bottom-right overlay displaying live `X`, `Y`, `Z` cursor positions in `data-mono-sm` over translucent background (`rgba(17, 26, 46, 0.85)`), bordered with 1px `#233251`.
+- **Tree View / Hierarchy Nodes:** Indented 12px per nesting tier, connected via subtle 1px dashed guideline tracks `#233251`.

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="dark default">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CIVIL ENGINEER PRO — Personal Engineering Operating System</title>
+    <meta name="description" content="Personal Engineering Operating System — full-stack, offline-first modular platform for civil, structural, quantity surveying, GIS/surveying, and construction engineering." />
+    <meta property="og:title" content="CIVIL ENGINEER PRO" />
+    <meta property="og:description" content="Personal Engineering Operating System for civil infrastructure, structural engineering, quantity surveying, and field management." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('cep_theme_class');
+          var legacy = localStorage.getItem('cep_blueprint_mode');
+          var isBlueprint =
+            saved === 'blueprint-mode' ||
+            saved === 'blueprint' ||
+            (saved === null && legacy === 'true');
+          var root = document.documentElement;
+          root.classList.remove('default', 'blueprint-mode');
+          root.classList.add(isBlueprint ? 'blueprint-mode' : 'default');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-[#60A5FA]/25 selection:text-[var(--cep-text)]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
